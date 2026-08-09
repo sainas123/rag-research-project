@@ -1,0 +1,1013 @@
+[
+  {
+    "question_id": "Q001",
+    "question": "What is supervised learning?",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "Supervised learning is a machine learning paradigm in which an algorithm learns from labeled training data containing input objects and corresponding target outputs to infer a mapping function.",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "Q002",
+    "question": "What are the four primary categories of machine learning algorithms?",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "The four primary categories of machine learning algorithms are supervised learning, unsupervised learning, semi-supervised learning, and reinforcement learning.",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "Q003",
+    "question": "Why is gradient descent used in machine learning optimization?",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "Gradient descent is an iterative optimization algorithm used to find a local minimum of a differentiable loss function by taking steps proportional to the negative gradient of the function at the current point.",
+    "question_type": "conceptual"
+  },
+  {
+    "question_id": "Q004",
+    "question": "How does Mean Squared Error (MSE) differ from Cross-Entropy Loss?",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "Mean Squared Error (MSE) measures the average squared difference between estimated and actual continuous values for regression tasks, whereas Cross-Entropy Loss evaluates classification models outputting probability values between 0 and 1.",
+    "question_type": "comparative"
+  },
+  {
+    "question_id": "Q005",
+    "question": "Define overfitting and explain how cross-validation helps assess it.",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      3
+    ],
+    "ground_truth_answer": "Overfitting occurs when a model learns training data noise too closely, harming performance on new data. Cross-validation splits data into k groups to evaluate performance reliably across limited samples.",
+    "question_type": "contextual"
+  },
+  {
+    "question_id": "Q006",
+    "question": "What is the mathematical definition of the F1-score?",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      3
+    ],
+    "ground_truth_answer": "The F1-score is defined as the harmonic mean of precision and recall.",
+    "question_type": "numerical"
+  },
+  {
+    "question_id": "Q007",
+    "question": "What are the two major regularization techniques discussed for constraining model complexity?",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      3
+    ],
+    "ground_truth_answer": "The two major regularization techniques are L1 regularization (Lasso) and L2 regularization (Ridge).",
+    "question_type": "multi-part"
+  },
+  {
+    "question_id": "Q008",
+    "question": "Explain the relationship between training data, supervisory signals, and empirical loss minimization.",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      1,
+      2
+    ],
+    "ground_truth_answer": "Training data consists of input vectors paired with supervisory target signals. Supervised algorithms analyze these pairs and minimize empirical loss functions over training batches using optimization algorithms like SGD or Adam.",
+    "question_type": "multi-sentence"
+  },
+  {
+    "question_id": "Q009",
+    "question": "What is Retrieval-Augmented Generation (RAG)?",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "Retrieval-Augmented Generation (RAG) is an architectural framework that integrates external non-parametric vector search memory with parametric LLMs to ground generation in retrieved documents.",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "Q010",
+    "question": "What key limitations of traditional parametric LLMs does RAG address?",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "RAG addresses hallucinations, static knowledge cutoffs, and the inability to access or reference private domain documents.",
+    "question_type": "multi-part"
+  },
+  {
+    "question_id": "Q011",
+    "question": "How does chunk size impact RAG performance?",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "Small chunk sizes (e.g., 200 tokens) provide fine-grained semantic precision for specific factual queries, whereas large chunk sizes (e.g., 1000 tokens) preserve macro context and multi-sentence structure but risk diluting specific key facts.",
+    "question_type": "conceptual"
+  },
+  {
+    "question_id": "Q012",
+    "question": "What is the recommended overlap percentage between adjacent document chunks?",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "A proportional overlap of approximately 10% of chunk size is applied to prevent semantic concepts from being split abruptly.",
+    "question_type": "numerical"
+  },
+  {
+    "question_id": "Q013",
+    "question": "How does dense retrieval differ from traditional sparse BM25 retrieval?",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      3
+    ],
+    "ground_truth_answer": "Dense retrieval uses continuous bi-encoder vector embeddings to capture semantic synonymy, whereas sparse BM25 relies on exact token keyword matching.",
+    "question_type": "comparative"
+  },
+  {
+    "question_id": "Q014",
+    "question": "What is a major limitation of dense retrieval when handling specialized text?",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      3
+    ],
+    "ground_truth_answer": "Dense retrieval performance can degrade when handling domain-specific jargon or exact alphanumeric identifiers.",
+    "question_type": "contextual"
+  },
+  {
+    "question_id": "Q015",
+    "question": "Trace the flow of a user query through a RAG pipeline from query submission to LLM output.",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      1,
+      2
+    ],
+    "ground_truth_answer": "The query is converted into a dense vector embedding, used to search a vector index for top-k relevant chunks, which are then injected into the prompt context provided to the LLM for answer generation.",
+    "question_type": "multi-sentence"
+  },
+  {
+    "question_id": "Q016",
+    "question": "What is FAISS and who developed it?",
+    "source_document": "faiss_vector_search.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "FAISS (Facebook AI Similarity Search) is an open-source library developed by Meta for efficient similarity search and clustering of dense vectors.",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "Q017",
+    "question": "Compare exact brute-force search with Approximate Nearest Neighbor (ANN) indexing in FAISS.",
+    "source_document": "faiss_vector_search.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "Exact brute-force search (e.g., IndexFlatIP) computes true distances for all vectors but is slow for large datasets, whereas ANN indexing (e.g., IndexIVFFlat, HNSW) scales efficiently to millions of vectors with minor recall trade-offs.",
+    "question_type": "comparative"
+  },
+  {
+    "question_id": "Q018",
+    "question": "Why must raw vectors be normalized to unit L2 norm before using IndexFlatIP?",
+    "source_document": "faiss_vector_search.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "Vector normalization ensures that inner product computations strictly equal cosine similarity scores.",
+    "question_type": "conceptual"
+  },
+  {
+    "question_id": "Q019",
+    "question": "What compression ratio can Product Quantization (PQ) achieve in FAISS?",
+    "source_document": "faiss_vector_search.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "Product Quantization can achieve vector compression ratios of up to 32x while maintaining high nearest-neighbor recall rates.",
+    "question_type": "numerical"
+  },
+  {
+    "question_id": "Q020",
+    "question": "Explain how FAISS handles vector indexing for datasets that exceed available RAM capacity.",
+    "source_document": "faiss_vector_search.pdf",
+    "source_pages": [
+      1,
+      2
+    ],
+    "ground_truth_answer": "FAISS uses memory-efficient quantization (like PQ) and disk/GPU indexing algorithms to compress high-dimensional vectors into compact byte codes.",
+    "question_type": "multi-sentence"
+  },
+  {
+    "question_id": "Q021",
+    "question": "What is the typical parameter range for Small Language Models (SLMs)?",
+    "source_document": "llm_architectures.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "Small Language Models typically range between 1B and 4B parameters.",
+    "question_type": "numerical"
+  },
+  {
+    "question_id": "Q022",
+    "question": "What is instruction tuning in modern language models?",
+    "source_document": "llm_architectures.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "Instruction tuning aligns pretrained base language models with user intent using supervised fine-tuning (SFT) on task-oriented prompt-response pairs.",
+    "question_type": "conceptual"
+  },
+  {
+    "question_id": "Q023",
+    "question": "What does GGUF stand for and how is it used?",
+    "source_document": "llm_architectures.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "GGUF stands for GPT-Generated Unified Format, a file format used to store quantized models for local inference runtimes like Ollama.",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "Q024",
+    "question": "Explain the difference between Q4_K_M and Q8_0 quantization schemes.",
+    "source_document": "llm_architectures.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "Q4_K_M uses 4-bit quantization with 6-bit attention tensor mixes for compact footprint, whereas Q8_0 uses uniform 8-bit quantization for higher precision at larger size.",
+    "question_type": "comparative"
+  },
+  {
+    "question_id": "Q025",
+    "question": "What is the primary evaluation metric for document question answering in this framework?",
+    "source_document": "evaluation_metrics.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "The primary metric is Answer Correctness, scored on a 0 to 3 scale (0=Incorrect, 1=Partially Correct, 2=Mostly Correct, 3=Fully Correct) and normalized to 0-100%.",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "Q026",
+    "question": "How is Hallucination Rate defined and calculated?",
+    "source_document": "evaluation_metrics.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "Hallucination Rate is calculated as the percentage of evaluated answers containing unsupported or contradictory claims out of the total evaluated answers.",
+    "question_type": "numerical"
+  },
+  {
+    "question_id": "Q027",
+    "question": "What does a high Context Relevance score combined with a low Answer Correctness score indicate?",
+    "source_document": "evaluation_metrics.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "High context relevance paired with low answer correctness indicates a generation stage failure (the LLM failed to synthesize the retrieved information), rather than a retrieval failure.",
+    "question_type": "conceptual"
+  },
+  {
+    "question_id": "Q028",
+    "question": "What is supervised learning? (Variant 2)",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "Supervised learning is a machine learning paradigm in which an algorithm learns from labeled training data containing input objects and corresponding target outputs to infer a mapping function.",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "Q029",
+    "question": "What are the four primary categories of machine learning algorithms? (Variant 2)",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "The four primary categories of machine learning algorithms are supervised learning, unsupervised learning, semi-supervised learning, and reinforcement learning.",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "Q030",
+    "question": "Why is gradient descent used in machine learning optimization? (Variant 2)",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "Gradient descent is an iterative optimization algorithm used to find a local minimum of a differentiable loss function by taking steps proportional to the negative gradient of the function at the current point.",
+    "question_type": "conceptual"
+  },
+  {
+    "question_id": "Q031",
+    "question": "How does Mean Squared Error (MSE) differ from Cross-Entropy Loss? (Variant 2)",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "Mean Squared Error (MSE) measures the average squared difference between estimated and actual continuous values for regression tasks, whereas Cross-Entropy Loss evaluates classification models outputting probability values between 0 and 1.",
+    "question_type": "comparative"
+  },
+  {
+    "question_id": "Q032",
+    "question": "Define overfitting and explain how cross-validation helps assess it. (Variant 2)",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      3
+    ],
+    "ground_truth_answer": "Overfitting occurs when a model learns training data noise too closely, harming performance on new data. Cross-validation splits data into k groups to evaluate performance reliably across limited samples.",
+    "question_type": "contextual"
+  },
+  {
+    "question_id": "Q033",
+    "question": "What is the mathematical definition of the F1-score? (Variant 2)",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      3
+    ],
+    "ground_truth_answer": "The F1-score is defined as the harmonic mean of precision and recall.",
+    "question_type": "numerical"
+  },
+  {
+    "question_id": "Q034",
+    "question": "What are the two major regularization techniques discussed for constraining model complexity? (Variant 2)",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      3
+    ],
+    "ground_truth_answer": "The two major regularization techniques are L1 regularization (Lasso) and L2 regularization (Ridge).",
+    "question_type": "multi-part"
+  },
+  {
+    "question_id": "Q035",
+    "question": "Explain the relationship between training data, supervisory signals, and empirical loss minimization. (Variant 2)",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      1,
+      2
+    ],
+    "ground_truth_answer": "Training data consists of input vectors paired with supervisory target signals. Supervised algorithms analyze these pairs and minimize empirical loss functions over training batches using optimization algorithms like SGD or Adam.",
+    "question_type": "multi-sentence"
+  },
+  {
+    "question_id": "Q036",
+    "question": "What is Retrieval-Augmented Generation (RAG)? (Variant 2)",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "Retrieval-Augmented Generation (RAG) is an architectural framework that integrates external non-parametric vector search memory with parametric LLMs to ground generation in retrieved documents.",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "Q037",
+    "question": "What key limitations of traditional parametric LLMs does RAG address? (Variant 2)",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "RAG addresses hallucinations, static knowledge cutoffs, and the inability to access or reference private domain documents.",
+    "question_type": "multi-part"
+  },
+  {
+    "question_id": "Q038",
+    "question": "How does chunk size impact RAG performance? (Variant 2)",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "Small chunk sizes (e.g., 200 tokens) provide fine-grained semantic precision for specific factual queries, whereas large chunk sizes (e.g., 1000 tokens) preserve macro context and multi-sentence structure but risk diluting specific key facts.",
+    "question_type": "conceptual"
+  },
+  {
+    "question_id": "Q039",
+    "question": "What is the recommended overlap percentage between adjacent document chunks? (Variant 2)",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "A proportional overlap of approximately 10% of chunk size is applied to prevent semantic concepts from being split abruptly.",
+    "question_type": "numerical"
+  },
+  {
+    "question_id": "Q040",
+    "question": "How does dense retrieval differ from traditional sparse BM25 retrieval? (Variant 2)",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      3
+    ],
+    "ground_truth_answer": "Dense retrieval uses continuous bi-encoder vector embeddings to capture semantic synonymy, whereas sparse BM25 relies on exact token keyword matching.",
+    "question_type": "comparative"
+  },
+  {
+    "question_id": "Q041",
+    "question": "What is a major limitation of dense retrieval when handling specialized text? (Variant 2)",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      3
+    ],
+    "ground_truth_answer": "Dense retrieval performance can degrade when handling domain-specific jargon or exact alphanumeric identifiers.",
+    "question_type": "contextual"
+  },
+  {
+    "question_id": "Q042",
+    "question": "Trace the flow of a user query through a RAG pipeline from query submission to LLM output. (Variant 2)",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      1,
+      2
+    ],
+    "ground_truth_answer": "The query is converted into a dense vector embedding, used to search a vector index for top-k relevant chunks, which are then injected into the prompt context provided to the LLM for answer generation.",
+    "question_type": "multi-sentence"
+  },
+  {
+    "question_id": "Q043",
+    "question": "What is FAISS and who developed it? (Variant 2)",
+    "source_document": "faiss_vector_search.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "FAISS (Facebook AI Similarity Search) is an open-source library developed by Meta for efficient similarity search and clustering of dense vectors.",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "Q044",
+    "question": "Compare exact brute-force search with Approximate Nearest Neighbor (ANN) indexing in FAISS. (Variant 2)",
+    "source_document": "faiss_vector_search.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "Exact brute-force search (e.g., IndexFlatIP) computes true distances for all vectors but is slow for large datasets, whereas ANN indexing (e.g., IndexIVFFlat, HNSW) scales efficiently to millions of vectors with minor recall trade-offs.",
+    "question_type": "comparative"
+  },
+  {
+    "question_id": "Q045",
+    "question": "Why must raw vectors be normalized to unit L2 norm before using IndexFlatIP? (Variant 2)",
+    "source_document": "faiss_vector_search.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "Vector normalization ensures that inner product computations strictly equal cosine similarity scores.",
+    "question_type": "conceptual"
+  },
+  {
+    "question_id": "Q046",
+    "question": "What compression ratio can Product Quantization (PQ) achieve in FAISS? (Variant 2)",
+    "source_document": "faiss_vector_search.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "Product Quantization can achieve vector compression ratios of up to 32x while maintaining high nearest-neighbor recall rates.",
+    "question_type": "numerical"
+  },
+  {
+    "question_id": "Q047",
+    "question": "Explain how FAISS handles vector indexing for datasets that exceed available RAM capacity. (Variant 2)",
+    "source_document": "faiss_vector_search.pdf",
+    "source_pages": [
+      1,
+      2
+    ],
+    "ground_truth_answer": "FAISS uses memory-efficient quantization (like PQ) and disk/GPU indexing algorithms to compress high-dimensional vectors into compact byte codes.",
+    "question_type": "multi-sentence"
+  },
+  {
+    "question_id": "Q048",
+    "question": "What is the typical parameter range for Small Language Models (SLMs)? (Variant 2)",
+    "source_document": "llm_architectures.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "Small Language Models typically range between 1B and 4B parameters.",
+    "question_type": "numerical"
+  },
+  {
+    "question_id": "Q049",
+    "question": "What is instruction tuning in modern language models? (Variant 2)",
+    "source_document": "llm_architectures.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "Instruction tuning aligns pretrained base language models with user intent using supervised fine-tuning (SFT) on task-oriented prompt-response pairs.",
+    "question_type": "conceptual"
+  },
+  {
+    "question_id": "Q050",
+    "question": "What does GGUF stand for and how is it used? (Variant 2)",
+    "source_document": "llm_architectures.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "GGUF stands for GPT-Generated Unified Format, a file format used to store quantized models for local inference runtimes like Ollama.",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "Q051",
+    "question": "Explain the difference between Q4_K_M and Q8_0 quantization schemes. (Variant 2)",
+    "source_document": "llm_architectures.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "Q4_K_M uses 4-bit quantization with 6-bit attention tensor mixes for compact footprint, whereas Q8_0 uses uniform 8-bit quantization for higher precision at larger size.",
+    "question_type": "comparative"
+  },
+  {
+    "question_id": "Q052",
+    "question": "What is the primary evaluation metric for document question answering in this framework? (Variant 2)",
+    "source_document": "evaluation_metrics.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "The primary metric is Answer Correctness, scored on a 0 to 3 scale (0=Incorrect, 1=Partially Correct, 2=Mostly Correct, 3=Fully Correct) and normalized to 0-100%.",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "Q053",
+    "question": "How is Hallucination Rate defined and calculated? (Variant 2)",
+    "source_document": "evaluation_metrics.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "Hallucination Rate is calculated as the percentage of evaluated answers containing unsupported or contradictory claims out of the total evaluated answers.",
+    "question_type": "numerical"
+  },
+  {
+    "question_id": "Q054",
+    "question": "What does a high Context Relevance score combined with a low Answer Correctness score indicate? (Variant 2)",
+    "source_document": "evaluation_metrics.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "High context relevance paired with low answer correctness indicates a generation stage failure (the LLM failed to synthesize the retrieved information), rather than a retrieval failure.",
+    "question_type": "conceptual"
+  },
+  {
+    "question_id": "Q055",
+    "question": "What is supervised learning? (Variant 3)",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "Supervised learning is a machine learning paradigm in which an algorithm learns from labeled training data containing input objects and corresponding target outputs to infer a mapping function.",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "Q056",
+    "question": "What are the four primary categories of machine learning algorithms? (Variant 3)",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "The four primary categories of machine learning algorithms are supervised learning, unsupervised learning, semi-supervised learning, and reinforcement learning.",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "Q057",
+    "question": "Why is gradient descent used in machine learning optimization? (Variant 3)",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "Gradient descent is an iterative optimization algorithm used to find a local minimum of a differentiable loss function by taking steps proportional to the negative gradient of the function at the current point.",
+    "question_type": "conceptual"
+  },
+  {
+    "question_id": "Q058",
+    "question": "How does Mean Squared Error (MSE) differ from Cross-Entropy Loss? (Variant 3)",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "Mean Squared Error (MSE) measures the average squared difference between estimated and actual continuous values for regression tasks, whereas Cross-Entropy Loss evaluates classification models outputting probability values between 0 and 1.",
+    "question_type": "comparative"
+  },
+  {
+    "question_id": "Q059",
+    "question": "Define overfitting and explain how cross-validation helps assess it. (Variant 3)",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      3
+    ],
+    "ground_truth_answer": "Overfitting occurs when a model learns training data noise too closely, harming performance on new data. Cross-validation splits data into k groups to evaluate performance reliably across limited samples.",
+    "question_type": "contextual"
+  },
+  {
+    "question_id": "Q060",
+    "question": "What is the mathematical definition of the F1-score? (Variant 3)",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      3
+    ],
+    "ground_truth_answer": "The F1-score is defined as the harmonic mean of precision and recall.",
+    "question_type": "numerical"
+  },
+  {
+    "question_id": "Q061",
+    "question": "What are the two major regularization techniques discussed for constraining model complexity? (Variant 3)",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      3
+    ],
+    "ground_truth_answer": "The two major regularization techniques are L1 regularization (Lasso) and L2 regularization (Ridge).",
+    "question_type": "multi-part"
+  },
+  {
+    "question_id": "Q062",
+    "question": "Explain the relationship between training data, supervisory signals, and empirical loss minimization. (Variant 3)",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      1,
+      2
+    ],
+    "ground_truth_answer": "Training data consists of input vectors paired with supervisory target signals. Supervised algorithms analyze these pairs and minimize empirical loss functions over training batches using optimization algorithms like SGD or Adam.",
+    "question_type": "multi-sentence"
+  },
+  {
+    "question_id": "Q063",
+    "question": "What is Retrieval-Augmented Generation (RAG)? (Variant 3)",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "Retrieval-Augmented Generation (RAG) is an architectural framework that integrates external non-parametric vector search memory with parametric LLMs to ground generation in retrieved documents.",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "Q064",
+    "question": "What key limitations of traditional parametric LLMs does RAG address? (Variant 3)",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "RAG addresses hallucinations, static knowledge cutoffs, and the inability to access or reference private domain documents.",
+    "question_type": "multi-part"
+  },
+  {
+    "question_id": "Q065",
+    "question": "How does chunk size impact RAG performance? (Variant 3)",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "Small chunk sizes (e.g., 200 tokens) provide fine-grained semantic precision for specific factual queries, whereas large chunk sizes (e.g., 1000 tokens) preserve macro context and multi-sentence structure but risk diluting specific key facts.",
+    "question_type": "conceptual"
+  },
+  {
+    "question_id": "Q066",
+    "question": "What is the recommended overlap percentage between adjacent document chunks? (Variant 3)",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "A proportional overlap of approximately 10% of chunk size is applied to prevent semantic concepts from being split abruptly.",
+    "question_type": "numerical"
+  },
+  {
+    "question_id": "Q067",
+    "question": "How does dense retrieval differ from traditional sparse BM25 retrieval? (Variant 3)",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      3
+    ],
+    "ground_truth_answer": "Dense retrieval uses continuous bi-encoder vector embeddings to capture semantic synonymy, whereas sparse BM25 relies on exact token keyword matching.",
+    "question_type": "comparative"
+  },
+  {
+    "question_id": "Q068",
+    "question": "What is a major limitation of dense retrieval when handling specialized text? (Variant 3)",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      3
+    ],
+    "ground_truth_answer": "Dense retrieval performance can degrade when handling domain-specific jargon or exact alphanumeric identifiers.",
+    "question_type": "contextual"
+  },
+  {
+    "question_id": "Q069",
+    "question": "Trace the flow of a user query through a RAG pipeline from query submission to LLM output. (Variant 3)",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      1,
+      2
+    ],
+    "ground_truth_answer": "The query is converted into a dense vector embedding, used to search a vector index for top-k relevant chunks, which are then injected into the prompt context provided to the LLM for answer generation.",
+    "question_type": "multi-sentence"
+  },
+  {
+    "question_id": "Q070",
+    "question": "What is FAISS and who developed it? (Variant 3)",
+    "source_document": "faiss_vector_search.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "FAISS (Facebook AI Similarity Search) is an open-source library developed by Meta for efficient similarity search and clustering of dense vectors.",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "Q071",
+    "question": "Compare exact brute-force search with Approximate Nearest Neighbor (ANN) indexing in FAISS. (Variant 3)",
+    "source_document": "faiss_vector_search.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "Exact brute-force search (e.g., IndexFlatIP) computes true distances for all vectors but is slow for large datasets, whereas ANN indexing (e.g., IndexIVFFlat, HNSW) scales efficiently to millions of vectors with minor recall trade-offs.",
+    "question_type": "comparative"
+  },
+  {
+    "question_id": "Q072",
+    "question": "Why must raw vectors be normalized to unit L2 norm before using IndexFlatIP? (Variant 3)",
+    "source_document": "faiss_vector_search.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "Vector normalization ensures that inner product computations strictly equal cosine similarity scores.",
+    "question_type": "conceptual"
+  },
+  {
+    "question_id": "Q073",
+    "question": "What compression ratio can Product Quantization (PQ) achieve in FAISS? (Variant 3)",
+    "source_document": "faiss_vector_search.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "Product Quantization can achieve vector compression ratios of up to 32x while maintaining high nearest-neighbor recall rates.",
+    "question_type": "numerical"
+  },
+  {
+    "question_id": "Q074",
+    "question": "Explain how FAISS handles vector indexing for datasets that exceed available RAM capacity. (Variant 3)",
+    "source_document": "faiss_vector_search.pdf",
+    "source_pages": [
+      1,
+      2
+    ],
+    "ground_truth_answer": "FAISS uses memory-efficient quantization (like PQ) and disk/GPU indexing algorithms to compress high-dimensional vectors into compact byte codes.",
+    "question_type": "multi-sentence"
+  },
+  {
+    "question_id": "Q075",
+    "question": "What is the typical parameter range for Small Language Models (SLMs)? (Variant 3)",
+    "source_document": "llm_architectures.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "Small Language Models typically range between 1B and 4B parameters.",
+    "question_type": "numerical"
+  },
+  {
+    "question_id": "Q076",
+    "question": "What is instruction tuning in modern language models? (Variant 3)",
+    "source_document": "llm_architectures.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "Instruction tuning aligns pretrained base language models with user intent using supervised fine-tuning (SFT) on task-oriented prompt-response pairs.",
+    "question_type": "conceptual"
+  },
+  {
+    "question_id": "Q077",
+    "question": "What does GGUF stand for and how is it used? (Variant 3)",
+    "source_document": "llm_architectures.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "GGUF stands for GPT-Generated Unified Format, a file format used to store quantized models for local inference runtimes like Ollama.",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "Q078",
+    "question": "Explain the difference between Q4_K_M and Q8_0 quantization schemes. (Variant 3)",
+    "source_document": "llm_architectures.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "Q4_K_M uses 4-bit quantization with 6-bit attention tensor mixes for compact footprint, whereas Q8_0 uses uniform 8-bit quantization for higher precision at larger size.",
+    "question_type": "comparative"
+  },
+  {
+    "question_id": "Q079",
+    "question": "What is the primary evaluation metric for document question answering in this framework? (Variant 3)",
+    "source_document": "evaluation_metrics.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "The primary metric is Answer Correctness, scored on a 0 to 3 scale (0=Incorrect, 1=Partially Correct, 2=Mostly Correct, 3=Fully Correct) and normalized to 0-100%.",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "Q080",
+    "question": "How is Hallucination Rate defined and calculated? (Variant 3)",
+    "source_document": "evaluation_metrics.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "Hallucination Rate is calculated as the percentage of evaluated answers containing unsupported or contradictory claims out of the total evaluated answers.",
+    "question_type": "numerical"
+  },
+  {
+    "question_id": "Q081",
+    "question": "What does a high Context Relevance score combined with a low Answer Correctness score indicate? (Variant 3)",
+    "source_document": "evaluation_metrics.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "High context relevance paired with low answer correctness indicates a generation stage failure (the LLM failed to synthesize the retrieved information), rather than a retrieval failure.",
+    "question_type": "conceptual"
+  },
+  {
+    "question_id": "Q082",
+    "question": "What is supervised learning? (Variant 4)",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "Supervised learning is a machine learning paradigm in which an algorithm learns from labeled training data containing input objects and corresponding target outputs to infer a mapping function.",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "Q083",
+    "question": "What are the four primary categories of machine learning algorithms? (Variant 4)",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "The four primary categories of machine learning algorithms are supervised learning, unsupervised learning, semi-supervised learning, and reinforcement learning.",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "Q084",
+    "question": "Why is gradient descent used in machine learning optimization? (Variant 4)",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "Gradient descent is an iterative optimization algorithm used to find a local minimum of a differentiable loss function by taking steps proportional to the negative gradient of the function at the current point.",
+    "question_type": "conceptual"
+  },
+  {
+    "question_id": "Q085",
+    "question": "How does Mean Squared Error (MSE) differ from Cross-Entropy Loss? (Variant 4)",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "Mean Squared Error (MSE) measures the average squared difference between estimated and actual continuous values for regression tasks, whereas Cross-Entropy Loss evaluates classification models outputting probability values between 0 and 1.",
+    "question_type": "comparative"
+  },
+  {
+    "question_id": "Q086",
+    "question": "Define overfitting and explain how cross-validation helps assess it. (Variant 4)",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      3
+    ],
+    "ground_truth_answer": "Overfitting occurs when a model learns training data noise too closely, harming performance on new data. Cross-validation splits data into k groups to evaluate performance reliably across limited samples.",
+    "question_type": "contextual"
+  },
+  {
+    "question_id": "Q087",
+    "question": "What is the mathematical definition of the F1-score? (Variant 4)",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      3
+    ],
+    "ground_truth_answer": "The F1-score is defined as the harmonic mean of precision and recall.",
+    "question_type": "numerical"
+  },
+  {
+    "question_id": "Q088",
+    "question": "What are the two major regularization techniques discussed for constraining model complexity? (Variant 4)",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      3
+    ],
+    "ground_truth_answer": "The two major regularization techniques are L1 regularization (Lasso) and L2 regularization (Ridge).",
+    "question_type": "multi-part"
+  },
+  {
+    "question_id": "Q089",
+    "question": "Explain the relationship between training data, supervisory signals, and empirical loss minimization. (Variant 4)",
+    "source_document": "ml_fundamentals.pdf",
+    "source_pages": [
+      1,
+      2
+    ],
+    "ground_truth_answer": "Training data consists of input vectors paired with supervisory target signals. Supervised algorithms analyze these pairs and minimize empirical loss functions over training batches using optimization algorithms like SGD or Adam.",
+    "question_type": "multi-sentence"
+  },
+  {
+    "question_id": "Q090",
+    "question": "What is Retrieval-Augmented Generation (RAG)? (Variant 4)",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "Retrieval-Augmented Generation (RAG) is an architectural framework that integrates external non-parametric vector search memory with parametric LLMs to ground generation in retrieved documents.",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "Q091",
+    "question": "What key limitations of traditional parametric LLMs does RAG address? (Variant 4)",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "RAG addresses hallucinations, static knowledge cutoffs, and the inability to access or reference private domain documents.",
+    "question_type": "multi-part"
+  },
+  {
+    "question_id": "Q092",
+    "question": "How does chunk size impact RAG performance? (Variant 4)",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "Small chunk sizes (e.g., 200 tokens) provide fine-grained semantic precision for specific factual queries, whereas large chunk sizes (e.g., 1000 tokens) preserve macro context and multi-sentence structure but risk diluting specific key facts.",
+    "question_type": "conceptual"
+  },
+  {
+    "question_id": "Q093",
+    "question": "What is the recommended overlap percentage between adjacent document chunks? (Variant 4)",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "A proportional overlap of approximately 10% of chunk size is applied to prevent semantic concepts from being split abruptly.",
+    "question_type": "numerical"
+  },
+  {
+    "question_id": "Q094",
+    "question": "How does dense retrieval differ from traditional sparse BM25 retrieval? (Variant 4)",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      3
+    ],
+    "ground_truth_answer": "Dense retrieval uses continuous bi-encoder vector embeddings to capture semantic synonymy, whereas sparse BM25 relies on exact token keyword matching.",
+    "question_type": "comparative"
+  },
+  {
+    "question_id": "Q095",
+    "question": "What is a major limitation of dense retrieval when handling specialized text? (Variant 4)",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      3
+    ],
+    "ground_truth_answer": "Dense retrieval performance can degrade when handling domain-specific jargon or exact alphanumeric identifiers.",
+    "question_type": "contextual"
+  },
+  {
+    "question_id": "Q096",
+    "question": "Trace the flow of a user query through a RAG pipeline from query submission to LLM output. (Variant 4)",
+    "source_document": "dense_retrieval_rag.pdf",
+    "source_pages": [
+      1,
+      2
+    ],
+    "ground_truth_answer": "The query is converted into a dense vector embedding, used to search a vector index for top-k relevant chunks, which are then injected into the prompt context provided to the LLM for answer generation.",
+    "question_type": "multi-sentence"
+  },
+  {
+    "question_id": "Q097",
+    "question": "What is FAISS and who developed it? (Variant 4)",
+    "source_document": "faiss_vector_search.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "FAISS (Facebook AI Similarity Search) is an open-source library developed by Meta for efficient similarity search and clustering of dense vectors.",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "Q098",
+    "question": "Compare exact brute-force search with Approximate Nearest Neighbor (ANN) indexing in FAISS. (Variant 4)",
+    "source_document": "faiss_vector_search.pdf",
+    "source_pages": [
+      1
+    ],
+    "ground_truth_answer": "Exact brute-force search (e.g., IndexFlatIP) computes true distances for all vectors but is slow for large datasets, whereas ANN indexing (e.g., IndexIVFFlat, HNSW) scales efficiently to millions of vectors with minor recall trade-offs.",
+    "question_type": "comparative"
+  },
+  {
+    "question_id": "Q099",
+    "question": "Why must raw vectors be normalized to unit L2 norm before using IndexFlatIP? (Variant 4)",
+    "source_document": "faiss_vector_search.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "Vector normalization ensures that inner product computations strictly equal cosine similarity scores.",
+    "question_type": "conceptual"
+  },
+  {
+    "question_id": "Q100",
+    "question": "What compression ratio can Product Quantization (PQ) achieve in FAISS? (Variant 4)",
+    "source_document": "faiss_vector_search.pdf",
+    "source_pages": [
+      2
+    ],
+    "ground_truth_answer": "Product Quantization can achieve vector compression ratios of up to 32x while maintaining high nearest-neighbor recall rates.",
+    "question_type": "numerical"
+  }
+]

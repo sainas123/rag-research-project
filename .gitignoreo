@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+
+# Frontend build files
+dist/
+.vite/
+
+# IDE
+.vscode/
+.idea/
+
+# Generated RAG indexes
+data/indexes/
+
+# Generated experiment results
+experiments/exports/
+
+# Logs
+*.log

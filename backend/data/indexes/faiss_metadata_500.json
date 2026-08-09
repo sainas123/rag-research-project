@@ -1,0 +1,134 @@
+[
+  {
+    "chunk_id": "doc_01_ml_p1_c1",
+    "document_id": "doc_01_ml",
+    "document_name": "ml_fundamentals.pdf",
+    "page_number": 1,
+    "chunk_index": 1,
+    "chunk_text": "Page 1: Introduction to Machine Learning\nMachine learning (ML) is a branch of artificial intelligence focused on building applications that learn\nfrom data and improve accuracy over time without being explicitly programmed. ML algorithms are\nbroadly categorized into supervised learning, unsupervised learning, semi-supervised learning, and\nreinforcement learning. Supervised learning algorithms build a mathematical model of a set of data\nthat contains both the inputs and the desired outputs. The data is known as training data, and\nconsists of a set of training examples. Each training example has one or more inputs and a desired\noutput, also known as a supervisory signal. In supervised learning, each example is a pair consisting\nof an input object (typically a vector) and a desired output value (also called the supervisory signal). A\nsupervised learning algorithm analyzes the training data and produces an inferred function, which can\nbe used for mapping new examples.",
+    "token_count": 192,
+    "start_token": 0,
+    "end_token": 192
+  },
+  {
+    "chunk_id": "doc_01_ml_p2_c2",
+    "document_id": "doc_01_ml",
+    "document_name": "ml_fundamentals.pdf",
+    "page_number": 2,
+    "chunk_index": 2,
+    "chunk_text": "Page 2: Optimization and Loss Functions\nGradient descent is a primary first-order iterative optimization algorithm for finding a local minimum of\na differentiable function. To find a local minimum using gradient descent, one takes steps proportional\nto the negative of the gradient (or approximate gradient) of the function at the current point. In\nsupervised machine learning, loss functions measure how far predicted values deviate from\nground-truth target values. For regression tasks, Mean Squared Error (MSE) is commonly computed\nas the average squared difference between estimated values and actual values. For classification\ntasks, Cross-Entropy Loss (also known as log loss) evaluates the performance of a classification\nmodel whose output is a probability value between 0 and 1. Optimization algorithms such as\nStochastic Gradient Descent (SGD) and Adam (Adaptive Moment Estimation) iteratively adjust model\nparameters theta to minimize the empirical loss over training batches.",
+    "token_count": 192,
+    "start_token": 0,
+    "end_token": 192
+  },
+  {
+    "chunk_id": "doc_01_ml_p3_c3",
+    "document_id": "doc_01_ml",
+    "document_name": "ml_fundamentals.pdf",
+    "page_number": 3,
+    "chunk_index": 3,
+    "chunk_text": "Page 3: Model Evaluation and Overfitting\nOverfitting is a statistical behavior in machine learning where a model models the training data too\nclosely, learning noisy fluctuations and detail that negatively impacts the model's performance on new\ndata. Cross-validation is a resampling technique used to evaluate machine learning models on a\nlimited data sample. The procedure has a single parameter called k that refers to the number of\ngroups that a given data sample is to be split into. Regularization techniques, such as L1\nregularization (Lasso) and L2 regularization (Ridge), add a penalty term to the loss function to\nconstrain model complexity. Precision measures the fraction of relevant instances among the\nretrieved instances, while Recall measures the fraction of relevant instances that were retrieved. The\nF1-score is defined as the harmonic mean of precision and recall.",
+    "token_count": 179,
+    "start_token": 0,
+    "end_token": 179
+  },
+  {
+    "chunk_id": "doc_02_rag_p1_c1",
+    "document_id": "doc_02_rag",
+    "document_name": "dense_retrieval_rag.pdf",
+    "page_number": 1,
+    "chunk_index": 1,
+    "chunk_text": "Page 1: Architecture of RAG Systems\nRetrieval-Augmented Generation (RAG) is an architectural framework designed to enhance the\ncapabilities of Large Language Models (LLMs) by integrating external knowledge bases into the text\ngeneration pipeline. Traditional parametric language models encode knowledge strictly within their\nweights, leading to potential hallucinations, static knowledge cutoffs, and inability to reference private\ndomain documents. RAG combines a non-parametric memory component?a dense vector index of\ndocument chunks?with a parametric generator model. When a user submits a query, the retrieval\ncomponent converts the query into a dense vector embedding, searches the vector index for the top-k\nmost semantically relevant document chunks, and injects these retrieved chunks into the prompt\ncontext provided to the LLM.",
+    "token_count": 161,
+    "start_token": 0,
+    "end_token": 161
+  },
+  {
+    "chunk_id": "doc_02_rag_p2_c2",
+    "document_id": "doc_02_rag",
+    "document_name": "dense_retrieval_rag.pdf",
+    "page_number": 2,
+    "chunk_index": 2,
+    "chunk_text": "Page 2: Document Chunking and Segmentation\nChunking is the process of splitting long source documents into smaller contiguous segments suitable\nfor vector embedding and context window inclusion. Document chunk size plays a crucial role in\nretrieval precision and generation context quality. Small chunk sizes (e.g., 200 tokens) yield\nfine-grained semantic representations that match specific factual queries accurately, but may lack\nsurrounding contextual details. Conversely, large chunk sizes (e.g., 1000 tokens) preserve macro\ncontext and multi-sentence narrative structure, but risk diluting specific key facts and increasing LLM\ncontext window consumption. A proportional overlap (e.g., 10% of chunk size) is typically applied\nbetween adjacent chunks to prevent critical semantic concepts from being split abruptly across chunk\nboundaries.",
+    "token_count": 165,
+    "start_token": 0,
+    "end_token": 165
+  },
+  {
+    "chunk_id": "doc_02_rag_p3_c3",
+    "document_id": "doc_02_rag",
+    "document_name": "dense_retrieval_rag.pdf",
+    "page_number": 3,
+    "chunk_index": 3,
+    "chunk_text": "Page 3: Comparative Performance Analysis\nDense retrieval relies on bi-encoder architectures where queries and document chunks are encoded\ninto a shared continuous vector space using pre-trained transformer embeddings (such as\nSentence-BERT or all-MiniLM-L6-v2). Semantic similarity is computed using inner product or cosine\ndistance. Compared to traditional keyword-based sparse retrieval (e.g., BM25), dense retrieval excels\nat capturing semantic synonymy and contextual meaning without requiring exact token matching.\nHowever, dense retrieval performance degrades when handling domain-specific jargon or exact\nalphanumeric identifiers. Hybrid retrieval pipelines combine dense semantic vector scores with sparse\nBM25 scores to achieve optimal recall across diverse query types.",
+    "token_count": 141,
+    "start_token": 0,
+    "end_token": 141
+  },
+  {
+    "chunk_id": "doc_03_faiss_p1_c1",
+    "document_id": "doc_03_faiss",
+    "document_name": "faiss_vector_search.pdf",
+    "page_number": 1,
+    "chunk_index": 1,
+    "chunk_text": "Page 1: FAISS Overview and Index Types\nFAISS (Facebook AI Similarity Search) is an open-source C++ library with Python bindings developed\nby Meta for efficient similarity search and clustering of dense vectors. It contains algorithms that\nsearch in sets of vectors of any size, up to those that cannot fit in RAM. The simplest index in FAISS\nis IndexFlatIP (Inner Product) and IndexFlatL2 (Euclidean distance). IndexFlatIP computes exact\nbrute-force cosine similarity when vectors are unit-normalized. For large-scale vector collections\ncontaining millions of entries, exact brute-force search becomes computationally prohibitive, requiring\napproximate nearest neighbor (ANN) indexing methods such as IndexIVFFlat (Inverted File Index) or\nHNSW (Hierarchical Navigable Small World graphs).",
+    "token_count": 170,
+    "start_token": 0,
+    "end_token": 170
+  },
+  {
+    "chunk_id": "doc_03_faiss_p2_c2",
+    "document_id": "doc_03_faiss",
+    "document_name": "faiss_vector_search.pdf",
+    "page_number": 2,
+    "chunk_index": 2,
+    "chunk_text": "Page 2: Vector Normalization and Quantization\nVector normalization scales raw embedding vectors to unit L2 norm, ensuring that inner product\ncalculations strictly equal cosine similarity scores. The cosine similarity score ranges between -1.0\nand +1.0, where +1.0 indicates identical directional alignment in high-dimensional vector space.\nQuantization techniques in FAISS, such as Product Quantization (PQ), compress high-dimensional\nfloating-point vectors into compact byte codes. Product Quantization divides a d-dimensional vector\ninto m sub-vectors, quantizing each sub-vector independently into cluster centroids. This achieves\ncompression ratios up to 32x while maintaining high nearest-neighbor recall rates during retrieval\noperations.",
+    "token_count": 144,
+    "start_token": 0,
+    "end_token": 144
+  },
+  {
+    "chunk_id": "doc_04_llm_p1_c1",
+    "document_id": "doc_04_llm",
+    "document_name": "llm_architectures.pdf",
+    "page_number": 1,
+    "chunk_index": 1,
+    "chunk_text": "Page 1: Small Language Models and Instruction Tuning\nSmall Language Models (SLMs) in the 1B to 4B parameter range have emerged as powerful\nalternatives for edge computing, privacy-preserving enterprise deployment, and local academic\nresearch. Instruction tuning aligns pretrained base models with user intent through supervised\nfine-tuning (SFT) on high-quality task-oriented prompt-response pairs. Instruction-tuned models like\nQwen2.5 (1.5B and 3B parameter variants) exhibit high reasoning capabilities, code understanding,\nand structured context comprehension while consuming less than 2 GB of RAM when executing\nquantized local inference.",
+    "token_count": 134,
+    "start_token": 0,
+    "end_token": 134
+  },
+  {
+    "chunk_id": "doc_04_llm_p2_c2",
+    "document_id": "doc_04_llm",
+    "document_name": "llm_architectures.pdf",
+    "page_number": 2,
+    "chunk_index": 2,
+    "chunk_text": "Page 2: Local Quantization Techniques\nQuantization reduces the precision of model weights from 16-bit floating point (FP16) or 32-bit (FP32)\ndown to 4-bit or 8-bit integers (INT4/INT8). GGUF (GPT-Generated Unified Format) is a file format\nused for storing quantized models for local inference runtimes like Ollama and llama.cpp. Common\nquantization schemes include Q4_K_M (4-bit medium quantization with 6-bit quantization for key\nattention tensors) and Q8_0 (8-bit quantization). Quantization significantly reduces model\nVRAM/RAM footprint and bandwidth demands, enabling real-time generation speeds exceeding 30\ntokens per second on consumer Apple Silicon laptops.",
+    "token_count": 158,
+    "start_token": 0,
+    "end_token": 158
+  },
+  {
+    "chunk_id": "doc_05_eval_p1_c1",
+    "document_id": "doc_05_eval",
+    "document_name": "evaluation_metrics.pdf",
+    "page_number": 1,
+    "chunk_index": 1,
+    "chunk_text": "Page 1: Evaluation Taxonomy and Ground Truth\nRigorous evaluation of Retrieval-Augmented Generation systems requires measuring performance\nacross both retrieval and generation stages. Ground truth evaluation datasets consist of benchmark\nquestions paired with human-verified reference answers and explicit source document references.\nThe primary evaluation metric for document question answering is Answer Correctness, which\nmeasures how accurately and completely a generated response matches the ground truth. Answer\nCorrectness is typically evaluated on a 4-point scale: 0 (Incorrect), 1 (Partially Correct), 2 (Mostly\nCorrect), and 3 (Fully Correct), normalized to a percentage scale (0% to 100%).",
+    "token_count": 138,
+    "start_token": 0,
+    "end_token": 138
+  },
+  {
+    "chunk_id": "doc_05_eval_p2_c2",
+    "document_id": "doc_05_eval",
+    "document_name": "evaluation_metrics.pdf",
+    "page_number": 2,
+    "chunk_index": 2,
+    "chunk_text": "Page 2: Hallucination Rate and Context Relevance\nA hallucination in RAG systems occurs when the LLM generates statements that are unsupported by\nor directly contradict the retrieved context documents. Hallucination Rate is calculated as the\npercentage of evaluated answers containing ungrounded claims out of the total evaluated questions.\nContext Relevance evaluates whether the retrieved document chunks actually contain necessary and\nsufficient information to answer the target query, scored on a 0 to 3 scale. High context relevance\npaired with low answer correctness indicates a generation failure, whereas low context relevance\nindicates a retrieval failure.",
+    "token_count": 123,
+    "start_token": 0,
+    "end_token": 123
+  }
+]
